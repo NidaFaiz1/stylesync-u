@@ -32,7 +32,7 @@ module.exports = async function sendOrderEmail(order) {
       to: process.env.OWNER_EMAIL || EMAIL_USER,
       replyTo: order.customer.email,
       subject: `New order: Rs. ${order.total}`,
-      html: `<h2>Naya order aaya hai</h2>
+      html: `<h2>New order recieved</h2>
         <p><b>${clean(order.customer.name)}</b><br>
         Phone: ${clean(order.customer.phone)}<br>
         Email: ${clean(order.customer.email)}<br>
